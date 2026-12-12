@@ -1,13 +1,64 @@
 {
   "id": "com.nuvio.tamilhub.catalog",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "name": "Nuvio Tamil Hub",
   "description": "Tamil-language movie and series discovery with release-year, rating and popularity sorting.",
-  "types": ["movie", "series"],
-  "idPrefixes": ["tmdb:"],
-  "resources": ["catalog", {"name":"meta","types":["movie","series"],"idPrefixes":["tmdb:"]}],
+  "types": [
+    "movie",
+    "series"
+  ],
+  "idPrefixes": [
+    "tmdb:"
+  ],
+  "resources": [
+    "catalog",
+    {
+      "name": "meta",
+      "types": [
+        "movie",
+        "series"
+      ],
+      "idPrefixes": [
+        "tmdb:"
+      ]
+    }
+  ],
   "catalogs": [
-    {"type":"movie","id":"tamil_movies","name":"Tamil Movies","extra":[{"name":"sort","options":["year_desc","year_asc","rating_desc","rating_asc","popularity_desc","popularity_asc"]},{"name":"genre","options":["Action","Comedy","Drama","Romance","Thriller","Crime","Horror"]}],"pageSize":20},
-    {"type":"series","id":"tamil_series","name":"Tamil Series","extra":[{"name":"sort","options":["year_desc","year_asc","rating_desc","rating_asc","popularity_desc","popularity_asc"]},{"name":"genre","options":["Action","Comedy","Drama","Romance","Thriller","Crime","Mystery"]}],"pageSize":20}
+    {
+      "type": "movie",
+      "id": "tamil_movies",
+      "name": "Tamil Movies",
+      "extra": [
+        {
+          "name": "sort",
+          "options": [
+            "year_desc",
+            "year_asc",
+            "rating_desc",
+            "rating_asc",
+            "popularity_desc",
+            "popularity_asc"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "series",
+      "id": "tamil_series",
+      "name": "Tamil Series",
+      "extra": [
+        {
+          "name": "sort",
+          "options": [
+            "year_desc",
+            "year_asc",
+            "rating_desc",
+            "rating_asc",
+            "popularity_desc",
+            "popularity_asc"
+          ]
+        }
+      ]
+    }
   ]
 }
